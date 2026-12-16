@@ -53,5 +53,15 @@ namespace StajVeIsTakipSistemi
                 XtraMessageBox.Show("Kayıt sırasında hata oluştu: " + hata.Message, "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void btnDurumGuncelle_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnKayitSil_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

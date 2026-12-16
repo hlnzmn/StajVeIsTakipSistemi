@@ -23,6 +23,21 @@ namespace StajVeIsTakipSistemi.Business
         }
         public List<StajBasvurusu> TumStajBasvurulariniGetir() => _stajRepo.TumunuGetir();
 
+        public void StajDurumGuncelle(int id, string yeniDurum)
+        {
+            StajBasvurusu staj = _stajRepo.IdIleGetir(id);
+            if (staj != null)
+            {
+                staj.Durum = yeniDurum;
+                _stajRepo.Guncelle(staj);
+            }
+        }
+
+        public void StajBasvurusuSil(int id)
+        {
+            _stajRepo.Sil(id);
+        }
+
         public void IsBasvurusuEkle(IsBasvurusu isBasvurusu)
         {
             if (string.IsNullOrWhiteSpace(isBasvurusu.PozisyonAdi))
@@ -30,6 +45,21 @@ namespace StajVeIsTakipSistemi.Business
             _isRepo.Ekle(isBasvurusu);
         }
         public List<IsBasvurusu> TumIsBasvurulariniGetir() => _isRepo.TumunuGetir();
+
+        public void IsDurumGuncelle(int id, string yeniDurum)
+        {
+            IsBasvurusu isBasvuru = _isRepo.IdIleGetir(id);
+            if (isBasvuru != null)
+            {
+                isBasvuru.Durum = yeniDurum;
+                _isRepo.Guncelle(isBasvuru);
+            }
+        }
+
+        public void IsBasvurusuSil(int id)
+        {
+            _isRepo.Sil(id);
+        }
 
         public void MulakatEkle(Mulakat mulakat) => _mulakatRepo.Ekle(mulakat);
     }

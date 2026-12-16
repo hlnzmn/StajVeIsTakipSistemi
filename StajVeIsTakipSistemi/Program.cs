@@ -1,13 +1,25 @@
 namespace StajVeIsTakipSistemi
+
 {
+
     internal static class Program
+
     {
-       
+
+
         [STAThread]
+
         static void Main()
-        { https://aka.ms/applicationconfiguration.
+
+        {
+        https://aka.ms/applicationconfiguration.
+
             ApplicationConfiguration.Initialize();
+
             Application.Run(new FrmAnaSayfa());
+
         }
+
     }
+
 }

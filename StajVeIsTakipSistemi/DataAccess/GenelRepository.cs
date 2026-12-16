@@ -12,7 +12,6 @@ namespace StajVeIsTakipSistemi.DataAccess
         public GenelRepository()
         {
             _context = new AppDbContext();
-   
             _context.Database.EnsureCreated();
             _dbSet = _context.Set<T>();
         }
@@ -37,6 +36,11 @@ namespace StajVeIsTakipSistemi.DataAccess
                 _dbSet.Remove(silinecek);
                 _context.SaveChanges();
             }
+        }
+
+        public T IdIleGetir(int id)
+        {
+            return _dbSet.Find(id);
         }
 
         public List<T> TumunuGetir()

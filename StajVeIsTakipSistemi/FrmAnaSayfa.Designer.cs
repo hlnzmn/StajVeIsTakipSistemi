@@ -29,13 +29,15 @@
         private void InitializeComponent()
         {
             ribbon = new DevExpress.XtraBars.Ribbon.RibbonControl();
-            ribbonPage1 = new DevExpress.XtraBars.Ribbon.RibbonPage();
-            ribbonPageGroup1 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
-            ribbonStatusBar = new DevExpress.XtraBars.Ribbon.RibbonStatusBar();
             btnYeniStaj = new DevExpress.XtraBars.BarButtonItem();
             btnYeniIs = new DevExpress.XtraBars.BarButtonItem();
             btnAiOnYazi = new DevExpress.XtraBars.BarButtonItem();
             btnYenile = new DevExpress.XtraBars.BarButtonItem();
+            btnDurumGuncelle = new DevExpress.XtraBars.BarButtonItem();
+            btnKayitSil = new DevExpress.XtraBars.BarButtonItem();
+            ribbonPage1 = new DevExpress.XtraBars.Ribbon.RibbonPage();
+            ribbonPageGroup1 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
+            ribbonStatusBar = new DevExpress.XtraBars.Ribbon.RibbonStatusBar();
             gridControl1 = new DevExpress.XtraGrid.GridControl();
             gridView1 = new DevExpress.XtraGrid.Views.Grid.GridView();
             ((System.ComponentModel.ISupportInitialize)ribbon).BeginInit();
@@ -46,35 +48,13 @@
             // ribbon
             // 
             ribbon.ExpandCollapseItem.Id = 0;
-            ribbon.Items.AddRange(new DevExpress.XtraBars.BarItem[] { ribbon.ExpandCollapseItem, btnYeniStaj, btnYeniIs, btnAiOnYazi, btnYenile });
+            ribbon.Items.AddRange(new DevExpress.XtraBars.BarItem[] { ribbon.ExpandCollapseItem, btnYeniStaj, btnYeniIs, btnAiOnYazi, btnYenile, btnDurumGuncelle, btnKayitSil });
             ribbon.Location = new Point(0, 0);
-            ribbon.MaxItemId = 5;
+            ribbon.MaxItemId = 7;
             ribbon.Name = "ribbon";
             ribbon.Pages.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPage[] { ribbonPage1 });
             ribbon.Size = new Size(1148, 231);
             ribbon.StatusBar = ribbonStatusBar;
-            // 
-            // ribbonPage1
-            // 
-            ribbonPage1.Groups.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPageGroup[] { ribbonPageGroup1 });
-            ribbonPage1.Name = "ribbonPage1";
-            ribbonPage1.Text = "Başvuru Yönetimi";
-            // 
-            // ribbonPageGroup1
-            // 
-            ribbonPageGroup1.ItemLinks.Add(btnYeniStaj);
-            ribbonPageGroup1.ItemLinks.Add(btnYeniIs);
-            ribbonPageGroup1.ItemLinks.Add(btnAiOnYazi);
-            ribbonPageGroup1.ItemLinks.Add(btnYenile);
-            ribbonPageGroup1.Name = "ribbonPageGroup1";
-            ribbonPageGroup1.Text = "İşlemler";
-            // 
-            // ribbonStatusBar
-            // 
-            ribbonStatusBar.Location = new Point(0, 662);
-            ribbonStatusBar.Name = "ribbonStatusBar";
-            ribbonStatusBar.Ribbon = ribbon;
-            ribbonStatusBar.Size = new Size(1148, 36);
             // 
             // btnYeniStaj
             // 
@@ -103,6 +83,43 @@
             btnYenile.Id = 4;
             btnYenile.Name = "btnYenile";
             btnYenile.ItemClick += btnYenile_ItemClick;
+            // 
+            // btnDurumGuncelle
+            // 
+            btnDurumGuncelle.Caption = "Durumu Güncelle";
+            btnDurumGuncelle.Id = 5;
+            btnDurumGuncelle.Name = "btnDurumGuncelle";
+            btnDurumGuncelle.ItemClick += btnDurumGuncelle_ItemClick;
+            // 
+            // btnKayitSil
+            // 
+            btnKayitSil.Caption = "Seçili Kaydı Sil";
+            btnKayitSil.Id = 6;
+            btnKayitSil.Name = "btnKayitSil";
+            // 
+            // ribbonPage1
+            // 
+            ribbonPage1.Groups.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPageGroup[] { ribbonPageGroup1 });
+            ribbonPage1.Name = "ribbonPage1";
+            ribbonPage1.Text = "Başvuru Yönetimi";
+            // 
+            // ribbonPageGroup1
+            // 
+            ribbonPageGroup1.ItemLinks.Add(btnYeniStaj);
+            ribbonPageGroup1.ItemLinks.Add(btnYeniIs);
+            ribbonPageGroup1.ItemLinks.Add(btnAiOnYazi);
+            ribbonPageGroup1.ItemLinks.Add(btnYenile);
+            ribbonPageGroup1.ItemLinks.Add(btnDurumGuncelle);
+            ribbonPageGroup1.ItemLinks.Add(btnKayitSil);
+            ribbonPageGroup1.Name = "ribbonPageGroup1";
+            ribbonPageGroup1.Text = "İşlemler";
+            // 
+            // ribbonStatusBar
+            // 
+            ribbonStatusBar.Location = new Point(0, 662);
+            ribbonStatusBar.Name = "ribbonStatusBar";
+            ribbonStatusBar.Ribbon = ribbon;
+            ribbonStatusBar.Size = new Size(1148, 36);
             // 
             // gridControl1
             // 
@@ -151,5 +168,7 @@
         private DevExpress.XtraBars.BarButtonItem btnYenile;
         private DevExpress.XtraGrid.GridControl gridControl1;
         private DevExpress.XtraGrid.Views.Grid.GridView gridView1;
+        private DevExpress.XtraBars.BarButtonItem btnDurumGuncelle;
+        private DevExpress.XtraBars.BarButtonItem btnKayitSil;
     }
 }
