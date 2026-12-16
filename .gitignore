@@ -362,3 +362,4 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 apikey.txt
+/StajVeIsTakipSistemi/gemini_api_key.txt
