@@ -22,15 +22,15 @@
 ---
 
 ## Mimari ve Klasör Yapısı
+```bash
 
-```text
 StajVeIsTakipSistemi/
 ├── Models/
 │   ├── BaseBasvuru.cs        # Ortak başvuru özelliklerini barındıran temel sınıf
 │   ├── StajBasvurusu.cs      # Staj türü ve zorunluluk/gün bilgilerini içeren türetilmiş sınıf
 │   └── IsBasvurusu.cs        # İş pozisyonu ve çalışma modeli detaylarını içeren türetilmiş sınıf
-├── Data/
-│   └── BasvuruManager.cs     # SQLite veritabanı bağlantısı, tablo oluşturma ve CRUD işlemleri
+├── DataAccess/
+│   └── GenelRepository.cs     # SQLite veritabanı bağlantısı, tablo oluşturma ve CRUD işlemleri
 ├── Forms/
 │   ├── FrmAnaSayfa.cs        # DevExpress GridControl tabanlı ana kontrol paneli
 │   ├── FrmStajEkle.cs        # Staj başvurusu kayıt ekranı
@@ -38,6 +38,7 @@ StajVeIsTakipSistemi/
 │   └── FrmAiOnYazi.cs        # Google Gemini API destekli ön yazı üretici modülü
 ├── Program.cs                # Uygulama başlangıç noktası
 └── .gitignore                # Hassas yapılandırma ve derleme dosyaları hariç tutma listesi
+```
 Kullanılan Teknolojiler KatmanTeknoloji / KütüphaneAçıklamaÇalışma Zamanı & Dil.NET 10 / C#Modern masaüstü uygulama geliştirme altyapısı
 Kullanıcı Arayüzü (UI)DevExpress WinForms v26.1.7XtraForm, GridControl, XtraMessageBox bileşenleri
 VeritabanıSQLite (Microsoft.Data.Sqlite)Kurulum gerektirmeyen, taşınabilir yerel ilişkisel veritabanı
